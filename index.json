@@ -104,7 +104,7 @@
    "title": "تقاليد المخطوط العربي القسم 1 معجم المصطلحات",
    "author": "",
    "type": "dictionary",
-   "bytes": 459498,
+   "bytes": 406061,
    "path": "dictionary/تقاليد المخطوط العربي القسم 1 معجم المصطلحات.txt",
    "source_catalog": "https://archive.org/details/1_20201020_20201020_1338",
    "title_source": "catalog"
@@ -149,7 +149,7 @@
    "title": "رسائل جامعية من العراق- التفسير -علوم القرآن",
    "author": "",
    "type": "letters",
-   "bytes": 1132069,
+   "bytes": 1104720,
    "path": "letters/رسائل جامعية من العراق- التفسير -علوم القرآن.txt",
    "source_catalog": "https://archive.org/details/18934",
    "title_source": "catalog"
@@ -365,7 +365,7 @@
    "title": "كتاب بحوث الإعجاز والتفسير في رسائل النور",
    "author": "",
    "type": "letters",
-   "bytes": 276718,
+   "bytes": 271501,
    "path": "letters/كتاب بحوث الإعجاز والتفسير في رسائل النور.txt",
    "source_catalog": "https://archive.org/details/0808Pdf_201804",
    "title_source": "catalog"
@@ -761,7 +761,7 @@
    "title": "تفسير فتح القدير - الشوكاني",
    "author": "المكتبة الشاملة",
    "type": "poetry",
-   "bytes": 13709065,
+   "bytes": 13490320,
    "path": "poetry/تفسير فتح القدير - الشوكاني.txt",
    "source_catalog": "https://archive.org/details/1414_20210211",
    "title_source": "catalog"
@@ -887,7 +887,7 @@
    "title": "تفسیرتبیان القرآن جلد 09",
    "author": "allama ghulam rasool saeedi",
    "type": "poetry",
-   "bytes": 3523045,
+   "bytes": 3476891,
    "path": "poetry/تفسیرتبیان القرآن جلد 09.txt",
    "source_catalog": "https://archive.org/details/09_20240925_20240925_1338",
    "title_source": "catalog"
@@ -896,7 +896,7 @@
    "title": "مجلة الأزهر الشريف المجلد 68 سنة 1416 هـ",
    "author": "",
    "type": "poetry",
-   "bytes": 3501695,
+   "bytes": 3395297,
    "path": "poetry/مجلة الأزهر الشريف المجلد 68 سنة 1416 هـ.txt",
    "source_catalog": "https://archive.org/details/068_20250911",
    "title_source": "catalog"
@@ -950,7 +950,7 @@
    "title": "تفسیرتبیان القرآن جلد 08",
    "author": "allama ghulam rasool saeedi",
    "type": "poetry",
-   "bytes": 3172581,
+   "bytes": 3132426,
    "path": "poetry/تفسیرتبیان القرآن جلد 08.txt",
    "source_catalog": "https://archive.org/details/08_20240925_20240925_1244",
    "title_source": "catalog"
@@ -1022,7 +1022,7 @@
    "title": "Arabic Books Collection",
    "author": "Aboo Nu'aym (Na'eem) Ahmadd Ibbn 'Abbdullaah Ibbn Ahmedd Ibbn Is'haaqq Ibbn Moosaa Ibbn Mahrawn Al-Mihraawnee Al-Isfahaanee (Isbahaanee) Ash-Shaafi'ee Al-Ash'ariyyah (R'A)",
    "type": "poetry",
-   "bytes": 3036560,
+   "bytes": 2950789,
    "path": "poetry/Arabic Books Collection.txt",
    "source_catalog": "https://archive.org/details/30552",
    "title_source": "catalog"
@@ -1058,7 +1058,7 @@
    "title": "القرآن الكريم بالرسم العثمانى وبهامشه تفسير الاما جليلين",
    "author": "",
    "type": "poetry",
-   "bytes": 2935598,
+   "bytes": 2855085,
    "path": "poetry/القرآن الكريم بالرسم العثمانى وبهامشه تفسير الاما جليلين.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -1130,7 +1130,7 @@
    "title": "[Tafsīr al Qurʼān]",
    "author": "",
    "type": "poetry",
-   "bytes": 2796678,
+   "bytes": 2755290,
    "path": "poetry/[Tafsīr al Qurʼān].txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -1319,7 +1319,7 @@
    "title": "كتاب دار السلام فيما يتعلق بالرؤيا والمنام",
    "author": "",
    "type": "poetry",
-   "bytes": 1944139,
+   "bytes": 1922142,
    "path": "poetry/كتاب دار السلام فيما يتعلق بالرؤيا والمنام.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -1508,7 +1508,7 @@
    "title": "Asmaau Alrijal W Alqbayl",
    "author": "Abw Jefr Muh’m~d Bn Jryr Alt’~bry",
    "type": "poetry",
-   "bytes": 1496151,
+   "bytes": 1457628,
    "path": "poetry/Asmaau Alrijal W Alqbayl.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.360908",
    "title_source": "catalog"
@@ -1562,7 +1562,7 @@
    "title": "سواطع الالهام",
    "author": "",
    "type": "poetry",
-   "bytes": 1411174,
+   "bytes": 1392076,
    "path": "poetry/سواطع الالهام.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -1931,7 +1931,7 @@
    "title": "Al Quran Nisf Awwal Maa Tarjuma Mouzeh Al Quran",
    "author": "Sheikh Waliullah Bin Abdur Raheem Mohaddis E Dehlavi",
    "type": "poetry",
-   "bytes": 979192,
+   "bytes": 927145,
    "path": "poetry/Al Quran Nisf Awwal Maa Tarjuma Mouzeh Al Quran.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.324043",
    "title_source": "catalog"
@@ -1994,7 +1994,7 @@
    "title": "زاد العقبى ج 1",
    "author": "",
    "type": "poetry",
-   "bytes": 932828,
+   "bytes": 874327,
    "path": "poetry/زاد العقبى ج 1.txt",
    "source_catalog": "https://archive.org/details/1_20201006_20201006_2232",
    "title_source": "catalog"
@@ -2039,7 +2039,7 @@
    "title": "كتاب الاثار الباقية عن القرون الخالية",
    "author": "",
    "type": "poetry",
-   "bytes": 899653,
+   "bytes": 786235,
    "path": "poetry/كتاب الاثار الباقية عن القرون الخالية (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -2156,7 +2156,7 @@
    "title": "تنوير الاقتباس، المسمى، بتفسير عبد الله بن عباس رض عنهما",
    "author": "\"الفيروزآبادي، محمد بن يعقوب\"",
    "type": "poetry",
-   "bytes": 828474,
+   "bytes": 798981,
    "path": "poetry/تنوير الاقتباس، المسمى، بتفسير عبد الله بن عباس رض عنهما.txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-156174",
    "title_source": "catalog"
@@ -2174,7 +2174,7 @@
    "title": "Kitāb Shāfī al 'alīl fī Sharḥ al Khams mi'a min al Tanzīl",
    "author": "",
    "type": "poetry",
-   "bytes": 821087,
+   "bytes": 801242,
    "path": "poetry/Kitāb Shāfī al 'alīl fī Sharḥ al Khams mi'a min al Tanzīl.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -2183,7 +2183,7 @@
    "title": "تنوير الاقتباس، المسمى، بتفسير عبد الله بن عباس رض عنهما",
    "author": "",
    "type": "poetry",
-   "bytes": 817618,
+   "bytes": 801715,
    "path": "poetry/تنوير الاقتباس، المسمى، بتفسير عبد الله بن عباس رض عنهما (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -2318,7 +2318,7 @@
    "title": "[The Koran]",
    "author": "",
    "type": "poetry",
-   "bytes": 753318,
+   "bytes": 701703,
    "path": "poetry/[The Koran].txt",
    "source_catalog": "https://archive.org/details/thekoran00kazarich",
    "title_source": "catalog"
@@ -2336,7 +2336,7 @@
    "title": "[The Koran]",
    "author": "",
    "type": "poetry",
-   "bytes": 738585,
+   "bytes": 705534,
    "path": "poetry/[The Koran] (2).txt",
    "source_catalog": "https://archive.org/details/thekoran00kazarich",
    "title_source": "catalog"
@@ -2363,7 +2363,7 @@
    "title": "التفسير المسيحى القديم للكتاب المقدس العهد الجديد الانجيل كما دونه متى 14 28",
    "author": "",
    "type": "poetry",
-   "bytes": 725129,
+   "bytes": 652187,
    "path": "poetry/التفسير المسيحى القديم للكتاب المقدس العهد الجديد الانجيل كما دونه متى 14 28.txt",
    "source_catalog": "https://archive.org/details/021428",
    "title_source": "catalog"
@@ -2417,7 +2417,7 @@
    "title": "المكاييل والموازين فى مصر القديمة رسالة ماجستير بجامعة القاهرة 1980م",
    "author": "",
    "type": "poetry",
-   "bytes": 707419,
+   "bytes": 600038,
    "path": "poetry/المكاييل والموازين فى مصر القديمة رسالة ماجستير بجامعة القاهرة 1980م.txt",
    "source_catalog": "https://archive.org/details/1980_20200614",
    "title_source": "catalog"
@@ -2453,7 +2453,7 @@
    "title": "Coranus arabice",
    "author": "",
    "type": "poetry",
-   "bytes": 661619,
+   "bytes": 637728,
    "path": "poetry/Coranus arabice.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -2687,7 +2687,7 @@
    "title": "المصحف الشريف طبعة قازان",
    "author": "",
    "type": "poetry",
-   "bytes": 584546,
+   "bytes": 542089,
    "path": "poetry/المصحف الشريف طبعة قازان.txt",
    "source_catalog": "https://archive.org/details/1509202315293715092023152937",
    "title_source": "catalog"
@@ -2957,7 +2957,7 @@
    "title": "كتاب قرآن مجيد مخطوط في البنجاب 1937",
    "author": "",
    "type": "poetry",
-   "bytes": 501512,
+   "bytes": 439744,
    "path": "poetry/كتاب قرآن مجيد مخطوط في البنجاب 1937.txt",
    "source_catalog": "https://archive.org/details/0457Pdf1937",
    "title_source": "catalog"
@@ -3047,7 +3047,7 @@
    "title": "الجزؤ الثلثون من لوامع البيان فى تفسير القرآن",
    "author": "\"الحيدر أبادي، أشرف الشمسي.\"",
    "type": "poetry",
-   "bytes": 475082,
+   "bytes": 463199,
    "path": "poetry/الجزؤ الثلثون من لوامع البيان فى تفسير القرآن.txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-028098",
    "title_source": "catalog"
@@ -3056,7 +3056,7 @@
    "title": "الجزؤ الثلثون من لوامع البيان فى تفسير القرآن",
    "author": "",
    "type": "poetry",
-   "bytes": 469563,
+   "bytes": 464133,
    "path": "poetry/الجزؤ الثلثون من لوامع البيان فى تفسير القرآن (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -3164,7 +3164,7 @@
    "title": "الجزؤ الثلثون من لوامع البيان فى تفسير القرآن",
    "author": "",
    "type": "poetry",
-   "bytes": 445102,
+   "bytes": 431494,
    "path": "poetry/الجزؤ الثلثون من لوامع البيان فى تفسير القرآن (4).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -3353,7 +3353,7 @@
    "title": "Alaat Tarikh Tabri",
    "author": "Lareb_bin_sad_al_qartabi",
    "type": "poetry",
-   "bytes": 377024,
+   "bytes": 341030,
    "path": "poetry/Alaat Tarikh Tabri.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.323523",
    "title_source": "catalog"
@@ -3389,7 +3389,7 @@
    "title": "القرآن الكريم بالخط المغربي السند 1895 623",
    "author": "",
    "type": "poetry",
-   "bytes": 371000,
+   "bytes": 327565,
    "path": "poetry/القرآن الكريم بالخط المغربي السند 1895 623.txt",
    "source_catalog": "https://archive.org/details/03161895pdf623",
    "title_source": "catalog"
@@ -3434,7 +3434,7 @@
    "title": "[al Qurʼān] - ldpd15147196",
    "author": "",
    "type": "poetry",
-   "bytes": 362680,
+   "bytes": 320006,
    "path": "poetry/[al Qurʼān] - ldpd15147196.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -3452,7 +3452,7 @@
    "title": "[al Qurʼān] - alquryayn00",
    "author": "",
    "type": "poetry",
-   "bytes": 356701,
+   "bytes": 303850,
    "path": "poetry/[al Qurʼān] - alquryayn00.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -3560,7 +3560,7 @@
    "title": "كتاب القرآن الكريم طبعة 1318 هجرية",
    "author": "",
    "type": "poetry",
-   "bytes": 337366,
+   "bytes": 308875,
    "path": "poetry/كتاب القرآن الكريم طبعة 1318 هجرية.txt",
    "source_catalog": "https://archive.org/details/0417Pdf1318",
    "title_source": "catalog"
@@ -3587,7 +3587,7 @@
    "title": "قرءان كريم موافق فى الرسم لمصحف سيدنا عثمان",
    "author": "د. ن",
    "type": "poetry",
-   "bytes": 333475,
+   "bytes": 312564,
    "path": "poetry/قرءان كريم موافق فى الرسم لمصحف سيدنا عثمان.txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-191587",
    "title_source": "catalog"
@@ -3623,7 +3623,7 @@
    "title": "كتاب شرح تنقيح فتح الكريم في تحرير أوجه القرآن العظيم للزيات",
    "author": "",
    "type": "poetry",
-   "bytes": 328351,
+   "bytes": 312790,
    "path": "poetry/كتاب شرح تنقيح فتح الكريم في تحرير أوجه القرآن العظيم للزيات.txt",
    "source_catalog": "https://archive.org/details/0719Pdf",
    "title_source": "catalog"
@@ -3632,7 +3632,7 @@
    "title": "قرءان كريم موافق فى الرسم لمصحف سيدنا عثمان",
    "author": "",
    "type": "poetry",
-   "bytes": 327601,
+   "bytes": 313578,
    "path": "poetry/قرءان كريم موافق فى الرسم لمصحف سيدنا عثمان (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -3659,7 +3659,7 @@
    "title": "كتاب الالفاظ الكتابية",
    "author": "",
    "type": "poetry",
-   "bytes": 324578,
+   "bytes": 306708,
    "path": "poetry/كتاب الالفاظ الكتابية.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -3668,7 +3668,7 @@
    "title": "القرآن الكريم الخطاط حافظ عثمان أفندي 621",
    "author": "",
    "type": "poetry",
-   "bytes": 322287,
+   "bytes": 270409,
    "path": "poetry/القرآن الكريم الخطاط حافظ عثمان أفندي 621.txt",
    "source_catalog": "https://archive.org/details/0315pdf621",
    "title_source": "catalog"
@@ -3794,7 +3794,7 @@
    "title": "كتاب معجم القرآن الكريم المفهرس",
    "author": "",
    "type": "poetry",
-   "bytes": 308915,
+   "bytes": 281694,
    "path": "poetry/كتاب معجم القرآن الكريم المفهرس.txt",
    "source_catalog": "https://archive.org/details/0915Pdf",
    "title_source": "catalog"
@@ -3848,7 +3848,7 @@
    "title": "Daleel Al Hairan Fil Kashf Min Ayat Al Quran",
    "author": "Ibn Saleh Nazim",
    "type": "poetry",
-   "bytes": 301565,
+   "bytes": 289549,
    "path": "poetry/Daleel Al Hairan Fil Kashf Min Ayat Al Quran.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.323279",
    "title_source": "catalog"
@@ -3893,7 +3893,7 @@
    "title": "مصحف المدينة - جديد",
    "author": "",
    "type": "poetry",
-   "bytes": 294178,
+   "bytes": 264824,
    "path": "poetry/مصحف المدينة - جديد.txt",
    "source_catalog": "https://archive.org/details/05mushafalmadinahnew549",
    "title_source": "catalog"
@@ -3920,7 +3920,7 @@
    "title": "القرآن الكريم بخط حافظ عثمان 1094هجـ 625",
    "author": "",
    "type": "poetry",
-   "bytes": 289906,
+   "bytes": 250312,
    "path": "poetry/القرآن الكريم بخط حافظ عثمان 1094هجـ 625.txt",
    "source_catalog": "https://archive.org/details/03171094pdf625",
    "title_source": "catalog"
@@ -4028,7 +4028,7 @@
    "title": "كتاب القرآن الكريم برواية ورش وبالخط المغربي طبعة الدار التونسية",
    "author": "",
    "type": "poetry",
-   "bytes": 276757,
+   "bytes": 248813,
    "path": "poetry/كتاب القرآن الكريم برواية ورش وبالخط المغربي طبعة الدار التونسية.txt",
    "source_catalog": "https://archive.org/details/0416Pdf",
    "title_source": "catalog"
@@ -4325,7 +4325,7 @@
    "title": "أحسن صحبة في رواية الإمام شعبة من قراءة عاصم بن أبي النجود الكوفي من طريقي الشاطبية والطيبة للشيخ توفيق ضمرة ضمره",
    "author": "",
    "type": "poetry",
-   "bytes": 226974,
+   "bytes": 217190,
    "path": "poetry/أحسن صحبة في رواية الإمام شعبة من قراءة عاصم بن أبي النجود الكوفي من طريقي الشاطبية والطيبة للشيخ توفيق ضمرة ضمره.txt",
    "source_catalog": "https://archive.org/details/12_20zzzzzzzzzz",
    "title_source": "catalog"
@@ -4847,7 +4847,7 @@
    "title": "رحلتي مع كوفيد 19 محول ( 1)",
    "author": "",
    "type": "poetry",
-   "bytes": 181558,
+   "bytes": 141152,
    "path": "poetry/رحلتي مع كوفيد 19 محول ( 1).txt",
    "source_catalog": "https://archive.org/details/19-1_20230620",
    "title_source": "catalog"
@@ -5738,7 +5738,7 @@
    "title": "كتاب المصحف الحسني المسبع",
    "author": "",
    "type": "poetry",
-   "bytes": 94491,
+   "bytes": 81928,
    "path": "poetry/كتاب المصحف الحسني المسبع.txt",
    "source_catalog": "https://archive.org/details/0454Pdf_201804",
    "title_source": "catalog"
@@ -5819,7 +5819,7 @@
    "title": "المصحف الجزائري العتيق مطبعة الثعالبية رودوسي ط 1931م",
    "author": "",
    "type": "poetry",
-   "bytes": 90049,
+   "bytes": 80176,
    "path": "poetry/المصحف الجزائري العتيق مطبعة الثعالبية رودوسي ط 1931م.txt",
    "source_catalog": "https://archive.org/details/1931_20200516",
    "title_source": "catalog"
@@ -6197,7 +6197,7 @@
    "title": "al-Qurʼān. [القرآن]",
    "author": "",
    "type": "poetry",
-   "bytes": 64084,
+   "bytes": 59487,
    "path": "poetry/al-Qurʼān. [القرآن] (2).txt",
    "source_catalog": "https://archive.org/details/lewis_o_021",
    "title_source": "catalog"
@@ -6431,7 +6431,7 @@
    "title": "ث654الغثفايلب",
    "author": "",
    "type": "poetry",
-   "bytes": 50236,
+   "bytes": 46985,
    "path": "poetry/ث654الغثفايلب.txt",
    "source_catalog": "https://archive.org/details/0_20240209_20240209_0726",
    "title_source": "catalog"
@@ -7241,7 +7241,7 @@
    "title": "معجزات القرآن والإعجاز العلمي بين الإعتقاد والخيال",
    "author": "",
    "type": "poetry",
-   "bytes": 30366,
+   "bytes": 27699,
    "path": "poetry/معجزات القرآن والإعجاز العلمي بين الإعتقاد والخيال.txt",
    "source_catalog": "https://archive.org/details/1ArmyYassinAssin",
    "title_source": "catalog"
@@ -7529,7 +7529,7 @@
    "title": "مُبْهَمَاتُ الْقُرْآنِ تَعْيِينٌ وَتَبْيِينٌ",
    "author": "أ. د. نايف بن سَعيد بن جُمعان الزهراني",
    "type": "poetry",
-   "bytes": 21541,
+   "bytes": 20400,
    "path": "poetry/مُبْهَمَاتُ الْقُرْآنِ تَعْيِينٌ وَتَبْيِينٌ.txt",
    "source_catalog": "https://archive.org/details/22630-1445",
    "title_source": "catalog"
@@ -7646,7 +7646,7 @@
    "title": "كتاب المختصر المفيد فى مباحث التجويد، المعروف، بتحفة الطلاب",
    "author": "",
    "type": "poetry",
-   "bytes": 20150,
+   "bytes": 19179,
    "path": "poetry/كتاب المختصر المفيد فى مباحث التجويد، المعروف، بتحفة الطلاب (3).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -7673,7 +7673,7 @@
    "title": "al-Juzʼ al-tāsiʻ",
    "author": "",
    "type": "poetry",
-   "bytes": 19409,
+   "bytes": 15712,
    "path": "poetry/al-Juzʼ al-tāsiʻ.txt",
    "source_catalog": "https://archive.org/details/ldpd_15265573_000",
    "title_source": "catalog"
@@ -7952,7 +7952,7 @@
    "title": "جادوکے علاج کا قرآنی وظیفہ 1",
    "author": "",
    "type": "poetry",
-   "bytes": 10407,
+   "bytes": 9186,
    "path": "poetry/جادوکے علاج کا قرآنی وظیفہ 1.txt",
    "source_catalog": "https://archive.org/details/1_20210428_20210428_1921",
    "title_source": "catalog"
@@ -8204,7 +8204,7 @@
    "title": "كتاب تلوين للأطفال: ألوان حسنية 1443 هـ",
    "author": "النبراس",
    "type": "poetry",
-   "bytes": 6058,
+   "bytes": 5280,
    "path": "poetry/كتاب تلوين للأطفال ألوان حسنية 1443 هـ.txt",
    "source_catalog": "https://archive.org/details/1443_20251022_202510",
    "title_source": "catalog"
@@ -8384,7 +8384,7 @@
    "title": "As-Sayyidu-t-Tafaaseeru-l-Qur'aanu-l-Kareem - Al-Anwaaru-l-Muttaqeen (Definitive)",
    "author": "",
    "type": "prose",
-   "bytes": 5395041,
+   "bytes": 5330650,
    "path": "prose/As-Sayyidu-t-Tafaaseeru-l-Qur'aanu-l-Kareem - Al-Anwaaru-l-Muttaqeen (Definitive).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -9059,7 +9059,7 @@
    "title": "تفسیرتبیان القرآن جلد 06",
    "author": "allama ghulam rasool saeedi",
    "type": "prose",
-   "bytes": 2973398,
+   "bytes": 2935405,
    "path": "prose/تفسیرتبیان القرآن جلد 06.txt",
    "source_catalog": "https://archive.org/details/06_20240925",
    "title_source": "catalog"
@@ -9104,7 +9104,7 @@
    "title": "صحيح تفسير ابن كثير",
    "author": "",
    "type": "prose",
-   "bytes": 2960219,
+   "bytes": 2864374,
    "path": "prose/صحيح تفسير ابن كثير.txt",
    "source_catalog": "https://archive.org/details/06_20210316",
    "title_source": "catalog"
@@ -9194,7 +9194,7 @@
    "title": "صحيح تفسير ابن كثير",
    "author": "",
    "type": "prose",
-   "bytes": 2879929,
+   "bytes": 2803273,
    "path": "prose/صحيح تفسير ابن كثير (2).txt",
    "source_catalog": "https://archive.org/details/04_20210316",
    "title_source": "catalog"
@@ -9257,7 +9257,7 @@
    "title": "صحيح تفسير ابن كثير",
    "author": "",
    "type": "prose",
-   "bytes": 2810194,
+   "bytes": 2731879,
    "path": "prose/صحيح تفسير ابن كثير (3).txt",
    "source_catalog": "https://archive.org/details/03_20210316",
    "title_source": "catalog"
@@ -9392,7 +9392,7 @@
    "title": "صحيح تفسير ابن كثير",
    "author": "",
    "type": "prose",
-   "bytes": 2743232,
+   "bytes": 2674586,
    "path": "prose/صحيح تفسير ابن كثير (4).txt",
    "source_catalog": "https://archive.org/details/05_20210316",
    "title_source": "catalog"
@@ -9401,7 +9401,7 @@
    "title": "Tafsirul Quranil Hakeem Al Mushtahir Bitafsirul Manar",
    "author": "Mohammad Rasheed Raza",
    "type": "prose",
-   "bytes": 2727638,
+   "bytes": 2677222,
    "path": "prose/Tafsirul Quranil Hakeem Al Mushtahir Bitafsirul Manar.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.431440",
    "title_source": "catalog"
@@ -9446,7 +9446,7 @@
    "title": "صحيح تفسير ابن كثير",
    "author": "",
    "type": "prose",
-   "bytes": 2699183,
+   "bytes": 2620658,
    "path": "prose/صحيح تفسير ابن كثير (5).txt",
    "source_catalog": "https://archive.org/details/01_20210316",
    "title_source": "catalog"
@@ -9797,7 +9797,7 @@
    "title": "الجزء الاول الرابع من السراج المنير فى الاعانة على کيم ال",
    "author": "",
    "type": "prose",
-   "bytes": 2378055,
+   "bytes": 2369043,
    "path": "prose/الجزء الاول الرابع من السراج المنير فى الاعانة على کيم ال (4).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -9995,7 +9995,7 @@
    "title": "الجزء الاول الرابع من السراج المنير فى الاعانة على معر کيم",
    "author": "",
    "type": "prose",
-   "bytes": 2289532,
+   "bytes": 2278526,
    "path": "prose/الجزء الاول الرابع من السراج المنير فى الاعانة على معر کيم (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -10472,7 +10472,7 @@
    "title": "Bayan Al Quran Yani Urdu Tarjuma Tul Quran Vol 3",
    "author": "Muhammad Ali",
    "type": "prose",
-   "bytes": 2127292,
+   "bytes": 2065896,
    "path": "prose/Bayan Al Quran Yani Urdu Tarjuma Tul Quran Vol 3.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.324057",
    "title_source": "catalog"
@@ -10517,7 +10517,7 @@
    "title": "Al Minar Tafseer Al Quran Vol 9",
    "author": "Syed Muhammad Rasheed Riza Munshi Mahillat Al Minar",
    "type": "prose",
-   "bytes": 2115387,
+   "bytes": 2084042,
    "path": "prose/Al Minar Tafseer Al Quran Vol 9.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.323769",
    "title_source": "catalog"
@@ -10598,7 +10598,7 @@
    "title": "Bayan Al Quran Yani Urdu Tarjuma Tul Quran Vol 2",
    "author": "Muhammad Ali",
    "type": "prose",
-   "bytes": 2081447,
+   "bytes": 2042272,
    "path": "prose/Bayan Al Quran Yani Urdu Tarjuma Tul Quran Vol 2.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.324041",
    "title_source": "catalog"
@@ -10697,7 +10697,7 @@
    "title": "مجلة الأزهر الشريف المجلد الثاني سنة 1350 هـ",
    "author": "",
    "type": "prose",
-   "bytes": 2036145,
+   "bytes": 1985508,
    "path": "prose/مجلة الأزهر الشريف المجلد الثاني سنة 1350 هـ.txt",
    "source_catalog": "https://archive.org/details/002_20250907",
    "title_source": "catalog"
@@ -10787,7 +10787,7 @@
    "title": "كتاب دار السلام فيما يتعلق بالرؤيا والمنام",
    "author": "حسين النوري",
    "type": "prose",
-   "bytes": 1972232,
+   "bytes": 1915596,
    "path": "prose/كتاب دار السلام فيما يتعلق بالرؤيا والمنام.txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-028723",
    "title_source": "catalog"
@@ -11012,7 +11012,7 @@
    "title": "هذا هو الكتاب المسمى الصافى فى التفسير كلام الله الوافى",
    "author": "\"الكاشي، محسن بن مرتضى\"",
    "type": "prose",
-   "bytes": 1769328,
+   "bytes": 1720201,
    "path": "prose/هذا هو الكتاب المسمى الصافى فى التفسير كلام الله الوافى.txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-071662",
    "title_source": "catalog"
@@ -11156,7 +11156,7 @@
    "title": "تأويلات القرآن للماتريدي 01",
    "author": "",
    "type": "prose",
-   "bytes": 1664598,
+   "bytes": 1626572,
    "path": "prose/تأويلات القرآن للماتريدي 01.txt",
    "source_catalog": "https://archive.org/details/01_20200811",
    "title_source": "catalog"
@@ -11255,7 +11255,7 @@
    "title": "مدارج السالكين",
    "author": "ابن قيم الجوزية",
    "type": "prose",
-   "bytes": 1616901,
+   "bytes": 1594910,
    "path": "prose/مدارج السالكين.txt",
    "source_catalog": "https://archive.org/details/01140248",
    "title_source": "catalog"
@@ -11318,7 +11318,7 @@
    "title": "Al Minar Tafseer Al Quran Vol 1",
    "author": "Syed Muhammad Rasheed Riza Munshi Mahillat Al Minar",
    "type": "prose",
-   "bytes": 1578661,
+   "bytes": 1555964,
    "path": "prose/Al Minar Tafseer Al Quran Vol 1.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.323756",
    "title_source": "catalog"
@@ -11372,7 +11372,7 @@
    "title": "‎⁨مصر القديمة الجزء 11 سليم حسن⁩",
    "author": "",
    "type": "prose",
-   "bytes": 1550846,
+   "bytes": 1477123,
    "path": "prose/‎⁨مصر القديمة الجزء 11 سليم حسن⁩.txt",
    "source_catalog": "https://archive.org/details/11_20250418_20250418_2227",
    "title_source": "catalog"
@@ -11498,7 +11498,7 @@
    "title": "Aḥkām Al Dalālah ʿalā Taḥrīr Al Risālah",
    "author": "",
    "type": "prose",
-   "bytes": 1491646,
+   "bytes": 1471464,
    "path": "prose/Aḥkām Al Dalālah ʿalā Taḥrīr Al Risālah.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -11570,7 +11570,7 @@
    "title": "Arabic Books Collection 4",
    "author": "",
    "type": "prose",
-   "bytes": 1451310,
+   "bytes": 1420553,
    "path": "prose/Arabic Books Collection 4.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -11966,7 +11966,7 @@
    "title": "Tfsyr Alquraan Alhkym Aljuzaau Alvany",
    "author": "Alaustaz- Muh’m~d Ebdh",
    "type": "prose",
-   "bytes": 1325860,
+   "bytes": 1306706,
    "path": "prose/Tfsyr Alquraan Alhkym Aljuzaau Alvany.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.323464",
    "title_source": "catalog"
@@ -11993,7 +11993,7 @@
    "title": "Annales quos scripsit Abu Djafar Mohammed Ibn Djarir at-Tabari, 3rd Series, II",
    "author": "Tabari, Abu Djafar Mohammad Ibn Djarir؛ Goeje, M. J. de (Ed.)؛ Guyard, S.",
    "type": "prose",
-   "bytes": 1320893,
+   "bytes": 1091609,
    "path": "prose/Annales quos scripsit Abu Djafar Mohammed Ibn Djarir at-Tabari, 3rd Series, II.txt",
    "source_catalog": "https://archive.org/details/india.history.resource.86977",
    "title_source": "catalog"
@@ -12101,7 +12101,7 @@
    "title": "FSRoumi Dirasat Alom Quran",
    "author": "",
    "type": "prose",
-   "bytes": 1284924,
+   "bytes": 1262654,
    "path": "prose/FSRoumi Dirasat Alom Quran.txt",
    "source_catalog": "https://archive.org/details/15-fsroumi-dirasat-alom-quran",
    "title_source": "catalog"
@@ -12362,7 +12362,7 @@
    "title": "Tarikh Duwalul Islam",
    "author": "Rizqullah Mabqaryus Al Sadfi",
    "type": "prose",
-   "bytes": 1242155,
+   "bytes": 1217140,
    "path": "prose/Tarikh Duwalul Islam.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.432556",
    "title_source": "catalog"
@@ -12416,7 +12416,7 @@
    "title": "Tarikh Ar Rusul Wal Mulook Tarikh E Tabari 40 To 65h",
    "author": "Abi Jafar Muhammad Bin Harir Tabari",
    "type": "prose",
-   "bytes": 1237271,
+   "bytes": 1199064,
    "path": "prose/Tarikh Ar Rusul Wal Mulook Tarikh E Tabari 40 To 65h.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.361103",
    "title_source": "catalog"
@@ -12524,7 +12524,7 @@
    "title": "العيون و الحقائق في أخبار الحقائق 528",
    "author": "",
    "type": "prose",
-   "bytes": 1213537,
+   "bytes": 1094104,
    "path": "prose/العيون و الحقائق في أخبار الحقائق 528.txt",
    "source_catalog": "https://archive.org/details/0267pdf528",
    "title_source": "catalog"
@@ -12884,7 +12884,7 @@
    "title": "الوجيز في علوم القرآن العزيز - أ. د. علي العبيد",
    "author": "الوجيز في علوم القرآن العزيز - أ. د. علي العبيد pdf",
    "type": "prose",
-   "bytes": 1137354,
+   "bytes": 1116574,
    "path": "prose/الوجيز في علوم القرآن العزيز - أ. د. علي العبيد.txt",
    "source_catalog": "https://archive.org/details/1101n",
    "title_source": "catalog"
@@ -12983,7 +12983,7 @@
    "title": "Al Quran Index",
    "author": "Not Available",
    "type": "prose",
-   "bytes": 1110595,
+   "bytes": 1076375,
    "path": "prose/Al Quran Index.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.324066",
    "title_source": "catalog"
@@ -13001,7 +13001,7 @@
    "title": "Al Quran Wa Huwal Huda Wal Furqan",
    "author": "Not Available",
    "type": "prose",
-   "bytes": 1109020,
+   "bytes": 1074000,
    "path": "prose/Al Quran Wa Huwal Huda Wal Furqan.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.324031",
    "title_source": "catalog"
@@ -13334,7 +13334,7 @@
    "title": "Economic Reform Methodology Abd Al Wahab Osman V 1",
    "author": "",
    "type": "prose",
-   "bytes": 1059006,
+   "bytes": 1025700,
    "path": "prose/Economic Reform Methodology Abd Al Wahab Osman V 1.txt",
    "source_catalog": "https://archive.org/details/016-economic-reform-methodology-abd-al-wahab-osman-v-1",
    "title_source": "catalog"
@@ -13559,7 +13559,7 @@
    "title": "Tarikh Duwalul Islam-1",
    "author": "Rizqullah Mabqaryus Al Sadfi",
    "type": "prose",
-   "bytes": 1012519,
+   "bytes": 991192,
    "path": "prose/Tarikh Duwalul Islam-1.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.432557",
    "title_source": "catalog"
@@ -13910,7 +13910,7 @@
    "title": "كتاب الاثار الباقية عن القرون الخالية",
    "author": "",
    "type": "prose",
-   "bytes": 960934,
+   "bytes": 793711,
    "path": "prose/كتاب الاثار الباقية عن القرون الخالية.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -13955,7 +13955,7 @@
    "title": "مجلة معهد الإمام الشاطبي للدراسات القرآنية",
    "author": "",
    "type": "prose",
-   "bytes": 955731,
+   "bytes": 930319,
    "path": "prose/مجلة معهد الإمام الشاطبي للدراسات القرآنية.txt",
    "source_catalog": "https://archive.org/details/03_20210313_202103",
    "title_source": "catalog"
@@ -14054,7 +14054,7 @@
    "title": "مجلة معهد الإمام الشاطبي للدراسات القرآنية",
    "author": "عبدالرزاق",
    "type": "prose",
-   "bytes": 948101,
+   "bytes": 924403,
    "path": "prose/مجلة معهد الإمام الشاطبي للدراسات القرآنية (2).txt",
    "source_catalog": "https://archive.org/details/03_20230821_20230821_2050",
    "title_source": "catalog"
@@ -14072,7 +14072,7 @@
    "title": "نسب معد واليمن الكبير",
    "author": "ابن الكلبي",
    "type": "prose",
-   "bytes": 946745,
+   "bytes": 915035,
    "path": "prose/نسب معد واليمن الكبير.txt",
    "source_catalog": "https://archive.org/details/1_20200220_20200220_1833",
    "title_source": "catalog"
@@ -14099,7 +14099,7 @@
    "title": "روح البیان ترجمہ تقدیس الایمان جلد 09",
    "author": "imam ismaeel haqqi",
    "type": "prose",
-   "bytes": 945805,
+   "bytes": 929073,
    "path": "prose/روح البیان ترجمہ تقدیس الایمان جلد 09.txt",
    "source_catalog": "https://archive.org/details/09_20240927_20240927_1345",
    "title_source": "catalog"
@@ -14135,7 +14135,7 @@
    "title": "هذا هو المجلد الثانى من التفسير المنير المسمى ببيان لعبادة",
    "author": "",
    "type": "prose",
-   "bytes": 941841,
+   "bytes": 929323,
    "path": "prose/هذا هو المجلد الثانى من التفسير المنير المسمى ببيان لعبادة.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -14144,7 +14144,7 @@
    "title": "كتاب الاثار الباقية عن القرون الخالية",
    "author": "",
    "type": "prose",
-   "bytes": 941729,
+   "bytes": 776050,
    "path": "prose/كتاب الاثار الباقية عن القرون الخالية (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -14189,7 +14189,7 @@
    "title": "المختارة 01122",
    "author": "",
    "type": "prose",
-   "bytes": 937786,
+   "bytes": 910493,
    "path": "prose/المختارة 01122.txt",
    "source_catalog": "https://archive.org/details/01122_202003",
    "title_source": "catalog"
@@ -14324,7 +14324,7 @@
    "title": "زبدة العرفان في وجوه القرآن",
    "author": "",
    "type": "prose",
-   "bytes": 910592,
+   "bytes": 894890,
    "path": "prose/زبدة العرفان في وجوه القرآن.txt",
    "source_catalog": "https://archive.org/details/1_20260708_20260708_2232",
    "title_source": "catalog"
@@ -14387,7 +14387,7 @@
    "title": "شرح فصوص الحكم",
    "author": "",
    "type": "prose",
-   "bytes": 907115,
+   "bytes": 901254,
    "path": "prose/شرح فصوص الحكم (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -14414,7 +14414,7 @@
    "title": "التبيان في تفسير القرآن شيخ الطائفة محمد بن الحسن الطوسي ج 1",
    "author": "",
    "type": "prose",
-   "bytes": 901773,
+   "bytes": 882185,
    "path": "prose/التبيان في تفسير القرآن شيخ الطائفة محمد بن الحسن الطوسي ج 1.txt",
    "source_catalog": "https://archive.org/details/1_20220711_20220711_1330",
    "title_source": "catalog"
@@ -14432,7 +14432,7 @@
    "title": "التبيان في تفسير القرآن شيخ الطائفة محمد بن الحسن الطوسي ج 1",
    "author": "",
    "type": "prose",
-   "bytes": 899803,
+   "bytes": 880060,
    "path": "prose/التبيان في تفسير القرآن شيخ الطائفة محمد بن الحسن الطوسي ج 1 (2).txt",
    "source_catalog": "https://archive.org/details/1_20220711_20220711_1330",
    "title_source": "catalog"
@@ -14630,7 +14630,7 @@
    "title": "الصورة الفنية في المثل القرآني ، دراسة نقدية وبلاغية الدكتور محمد حسين علي الصغير ج 1",
    "author": "azk",
    "type": "prose",
-   "bytes": 879046,
+   "bytes": 863550,
    "path": "prose/الصورة الفنية في المثل القرآني ، دراسة نقدية وبلاغية الدكتور محمد حسين علي الصغير ج 1.txt",
    "source_catalog": "https://archive.org/details/1_20240427_20240427_1000",
    "title_source": "catalog"
@@ -14639,7 +14639,7 @@
    "title": "خطابات محمد خان إلى سعيد شيمي ج 1",
    "author": "",
    "type": "prose",
-   "bytes": 877667,
+   "bytes": 859272,
    "path": "prose/خطابات محمد خان إلى سعيد شيمي ج 1.txt",
    "source_catalog": "https://archive.org/details/1_20220317_20220317_1352",
    "title_source": "catalog"
@@ -14855,7 +14855,7 @@
    "title": "كتاب مواهب الصمد فى حل الفاظ الزبد على مذهب ا لشافعى",
    "author": "",
    "type": "prose",
-   "bytes": 859515,
+   "bytes": 854248,
    "path": "prose/كتاب مواهب الصمد فى حل الفاظ الزبد على مذهب ا لشافعى.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -15044,7 +15044,7 @@
    "title": "الموروث الأسطوري في تفسير ابن كثير",
    "author": "",
    "type": "prose",
-   "bytes": 842539,
+   "bytes": 821391,
    "path": "prose/الموروث الأسطوري في تفسير ابن كثير.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -15062,7 +15062,7 @@
    "title": "Al Ekhbare Attival",
    "author": "Hanifah Ahmed Bin Daoud",
    "type": "prose",
-   "bytes": 839733,
+   "bytes": 822080,
    "path": "prose/Al Ekhbare Attival.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.488734",
    "title_source": "catalog"
@@ -15071,7 +15071,7 @@
    "title": "القدس الخالدة - د. عبد الحميد زايد",
    "author": "aghiras",
    "type": "prose",
-   "bytes": 839727,
+   "bytes": 816723,
    "path": "prose/القدس الخالدة - د. عبد الحميد زايد.txt",
    "source_catalog": "https://archive.org/details/1-2000_202105",
    "title_source": "catalog"
@@ -15161,7 +15161,7 @@
    "title": "تحفة الأريب بما في القرآن من الغريب",
    "author": "Azk",
    "type": "prose",
-   "bytes": 826955,
+   "bytes": 803682,
    "path": "prose/تحفة الأريب بما في القرآن من الغريب.txt",
    "source_catalog": "https://archive.org/details/000134_202506",
    "title_source": "catalog"
@@ -15377,7 +15377,7 @@
    "title": "Z̲akhīrat al-ākhirah bihamrāh bā kuhantarīn tarjumah az adʻiyah-yi shīʻah",
    "author": "",
    "type": "prose",
-   "bytes": 800065,
+   "bytes": 776213,
    "path": "prose/Z̲akhīrat al-ākhirah bihamrāh bā kuhantarīn tarjumah az adʻiyah-yi shīʻah.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -15521,7 +15521,7 @@
    "title": "The travels of ibn Jubayr",
    "author": "",
    "type": "prose",
-   "bytes": 788164,
+   "bytes": 654528,
    "path": "prose/The travels of ibn Jubayr.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -15719,7 +15719,7 @@
    "title": "كتاب أحمد خصخوصى الحمق والجنون فى التراث العربى من الجاهلية الى اواخر القرن الرابع",
    "author": "",
    "type": "prose",
-   "bytes": 773216,
+   "bytes": 761223,
    "path": "prose/كتاب أحمد خصخوصى الحمق والجنون فى التراث العربى من الجاهلية الى اواخر القرن الرابع.txt",
    "source_catalog": "https://archive.org/details/0113pdf..",
    "title_source": "catalog"
@@ -16124,7 +16124,7 @@
    "title": "Tajil Nada",
    "author": "",
    "type": "prose",
-   "bytes": 728707,
+   "bytes": 708701,
    "path": "prose/Tajil Nada.txt",
    "source_catalog": "https://archive.org/details/06-tajil-nada",
    "title_source": "catalog"
@@ -16232,7 +16232,7 @@
    "title": "كتاب اسباب النزول المسمى لباب النقول في أسباب النزول",
    "author": "",
    "type": "prose",
-   "bytes": 718823,
+   "bytes": 681629,
    "path": "prose/كتاب اسباب النزول المسمى لباب النقول في أسباب النزول.txt",
    "source_catalog": "https://archive.org/details/0116Pdf",
    "title_source": "catalog"
@@ -16763,7 +16763,7 @@
    "title": "التّدبر القُرآني",
    "author": "sami",
    "type": "prose",
-   "bytes": 662426,
+   "bytes": 644720,
    "path": "prose/التّدبر القُرآني.txt",
    "source_catalog": "https://archive.org/details/1_20251117_20251117_2117",
    "title_source": "catalog"
@@ -16799,7 +16799,7 @@
    "title": "Annales quos scripsit Abu Djafar Mohammed ibn Djarir at-Tabari, Vol. III, Part II",
    "author": "Tabari, Abu Jafar Mohammad Ibn Juarir؛ Goeje, M. J. de (Ed.)؛ Houtsma, M. Th.",
    "type": "prose",
-   "bytes": 657840,
+   "bytes": 643169,
    "path": "prose/Annales quos scripsit Abu Djafar Mohammed ibn Djarir at-Tabari, Vol. III, Part II.txt",
    "source_catalog": "https://archive.org/details/india.history.resource.85738",
    "title_source": "catalog"
@@ -16934,7 +16934,7 @@
    "title": "Al Mufaṣṣal opus De re grammatica arabicum - almufaalopus",
    "author": "",
    "type": "prose",
-   "bytes": 645164,
+   "bytes": 577699,
    "path": "prose/Al Mufaṣṣal opus De re grammatica arabicum - almufaalopus.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -17213,7 +17213,7 @@
    "title": "منتخب تخجيل من حرف الانجيل",
    "author": "",
    "type": "prose",
-   "bytes": 616302,
+   "bytes": 589815,
    "path": "prose/منتخب تخجيل من حرف الانجيل.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -17240,7 +17240,7 @@
    "title": "منتخب تخجيل من حرف الانجيل",
    "author": "",
    "type": "prose",
-   "bytes": 613839,
+   "bytes": 585429,
    "path": "prose/منتخب تخجيل من حرف الانجيل (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -18023,7 +18023,7 @@
    "title": "جمالية الفن العربي",
    "author": "ياسر الهادي حامد",
    "type": "prose",
-   "bytes": 544582,
+   "bytes": 528317,
    "path": "prose/جمالية الفن العربي.txt",
    "source_catalog": "https://archive.org/details/014_20201107_202011",
    "title_source": "catalog"
@@ -18041,7 +18041,7 @@
    "title": "صناعة الآخر المسلم في الفكر الغربي المعاصر Z كتاب",
    "author": "",
    "type": "prose",
-   "bytes": 540703,
+   "bytes": 491085,
    "path": "prose/صناعة الآخر المسلم في الفكر الغربي المعاصر Z كتاب.txt",
    "source_catalog": "https://archive.org/details/0881ZPdf",
    "title_source": "catalog"
@@ -19310,7 +19310,7 @@
    "title": "فائدة من تفسير أضواءالبيان",
    "author": "",
    "type": "prose",
-   "bytes": 437911,
+   "bytes": 428704,
    "path": "prose/فائدة من تفسير أضواءالبيان.txt",
    "source_catalog": "https://archive.org/details/1000_20231029",
    "title_source": "catalog"
@@ -19400,7 +19400,7 @@
    "title": "ابن تيمية فيلسوف الفطرة ط 2 د البريدي Compressed",
    "author": "",
    "type": "prose",
-   "bytes": 429085,
+   "bytes": 415175,
    "path": "prose/ابن تيمية فيلسوف الفطرة ط 2 د البريدي Compressed.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -19778,7 +19778,7 @@
    "title": "سؤالات ابن وهف لشيخ الإسلام الإمام المجدد عبد العزيز بن باز",
    "author": "",
    "type": "prose",
-   "bytes": 409006,
+   "bytes": 400750,
    "path": "prose/سؤالات ابن وهف لشيخ الإسلام الإمام المجدد عبد العزيز بن باز.txt",
    "source_catalog": "https://archive.org/details/142909",
    "title_source": "catalog"
@@ -19895,7 +19895,7 @@
    "title": "كتاب الألفاظ الفارسية المعربة",
    "author": "",
    "type": "prose",
-   "bytes": 402106,
+   "bytes": 391930,
    "path": "prose/كتاب الألفاظ الفارسية المعربة (3).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -19931,7 +19931,7 @@
    "title": "كتاب الألفاظ الفارسية المعربة",
    "author": "",
    "type": "prose",
-   "bytes": 400753,
+   "bytes": 384733,
    "path": "prose/كتاب الألفاظ الفارسية المعربة (4).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -20003,7 +20003,7 @@
    "title": "كتاب الألفاظ الفارسية المعربة",
    "author": "",
    "type": "prose",
-   "bytes": 397448,
+   "bytes": 387456,
    "path": "prose/كتاب الألفاظ الفارسية المعربة (5).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -20075,7 +20075,7 @@
    "title": "كتاب الألفاظ الفارسية المعربة",
    "author": "",
    "type": "prose",
-   "bytes": 396165,
+   "bytes": 380669,
    "path": "prose/كتاب الألفاظ الفارسية المعربة (6).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -20102,7 +20102,7 @@
    "title": "Al-Muffassal Opus de re Grammatica Arabicum Auctore Abul-Kasim Mahmud Bin Omar Zamahsrio Ad Fidem Codicum Manu Scriptorum",
    "author": "Broch, J. P. (Ed.)",
    "type": "prose",
-   "bytes": 394541,
+   "bytes": 348552,
    "path": "prose/Al-Muffassal Opus de re Grammatica Arabicum Auctore Abul-Kasim Mahmud Bin Omar Zamahsrio Ad Fidem Codicum Manu Scriptoru.txt",
    "source_catalog": "https://archive.org/details/india.history.resource.53420",
    "title_source": "catalog"
@@ -20498,7 +20498,7 @@
    "title": "التكالب الإستعماري على زنجبار في عهد السلطان برغش بن سعيد، 1870 1888م فرحة محمود حامد",
    "author": "",
    "type": "prose",
-   "bytes": 364003,
+   "bytes": 355767,
    "path": "prose/التكالب الإستعماري على زنجبار في عهد السلطان برغش بن سعيد، 1870 1888م فرحة محمود حامد.txt",
    "source_catalog": "https://archive.org/details/1870-1888",
    "title_source": "catalog"
@@ -20840,7 +20840,7 @@
    "title": "أجراء وأبناء سلسلة قصص مسيحيه - مراجعه الانبا ارسانيوس",
    "author": "",
    "type": "prose",
-   "bytes": 343346,
+   "bytes": 332699,
    "path": "prose/أجراء وأبناء سلسلة قصص مسيحيه - مراجعه الانبا ارسانيوس.txt",
    "source_catalog": "https://archive.org/details/113_20190910",
    "title_source": "catalog"
@@ -20903,7 +20903,7 @@
    "title": "قصيد بارمينيدس الى ينابيع الفلسفه",
    "author": "",
    "type": "prose",
-   "bytes": 337636,
+   "bytes": 321794,
    "path": "prose/قصيد بارمينيدس الى ينابيع الفلسفه.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -21011,7 +21011,7 @@
    "title": "القوة في القرآن الكريم Z كتاب",
    "author": "",
    "type": "prose",
-   "bytes": 329071,
+   "bytes": 312725,
    "path": "prose/القوة في القرآن الكريم Z كتاب.txt",
    "source_catalog": "https://archive.org/details/0567ZPdf",
    "title_source": "catalog"
@@ -21092,7 +21092,7 @@
    "title": "التواصل بين المجتمع الجزائري والدولة العثمانية بعد الإحتلال من 1830 1914",
    "author": "",
    "type": "prose",
-   "bytes": 323356,
+   "bytes": 316425,
    "path": "prose/التواصل بين المجتمع الجزائري والدولة العثمانية بعد الإحتلال من 1830 1914.txt",
    "source_catalog": "https://archive.org/details/18301914_202003",
    "title_source": "catalog"
@@ -21272,7 +21272,7 @@
    "title": "الخط المغربي بين التجريد والتجسيد",
    "author": "عبدالرزاق",
    "type": "prose",
-   "bytes": 313169,
+   "bytes": 307720,
    "path": "prose/الخط المغربي بين التجريد والتجسيد.txt",
    "source_catalog": "https://archive.org/details/1_20240113_20240113_1547",
    "title_source": "catalog"
@@ -21803,7 +21803,7 @@
    "title": "اوامر وتعليمات مساحة فك الزمام",
    "author": "",
    "type": "prose",
-   "bytes": 283696,
+   "bytes": 275513,
    "path": "prose/اوامر وتعليمات مساحة فك الزمام (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -21812,7 +21812,7 @@
    "title": "تفسير الفقهاء وتكذيب السفهاء للغزنوي",
    "author": "",
    "type": "prose",
-   "bytes": 281933,
+   "bytes": 276235,
    "path": "prose/تفسير الفقهاء وتكذيب السفهاء للغزنوي.txt",
    "source_catalog": "https://archive.org/details/0_20230822_202308",
    "title_source": "catalog"
@@ -23342,7 +23342,7 @@
    "title": "تفسير السعدي جز عم نسخة 1 ( 1)",
    "author": "",
    "type": "prose",
-   "bytes": 201218,
+   "bytes": 196985,
    "path": "prose/تفسير السعدي جز عم نسخة 1 ( 1).txt",
    "source_catalog": "https://archive.org/details/1-1_20250815_20250815_2036",
    "title_source": "catalog"
@@ -23945,7 +23945,7 @@
    "title": "الاستشرلق سورة [طه] في الترجمات العبرية لمعاني القرآن الكريم كتاب",
    "author": "",
    "type": "prose",
-   "bytes": 178196,
+   "bytes": 166200,
    "path": "prose/الاستشرلق سورة [طه] في الترجمات العبرية لمعاني القرآن الكريم كتاب.txt",
    "source_catalog": "https://archive.org/details/0443Pdf_20180403",
    "title_source": "catalog"
@@ -24179,7 +24179,7 @@
    "title": "كتاب منظومتان في متشابه القرآن تعريف ومقارنة",
    "author": "",
    "type": "prose",
-   "bytes": 167764,
+   "bytes": 165008,
    "path": "prose/كتاب منظومتان في متشابه القرآن تعريف ومقارنة.txt",
    "source_catalog": "https://archive.org/details/0948Pdf",
    "title_source": "catalog"
@@ -24233,7 +24233,7 @@
    "title": "تج ِِِِ1",
    "author": "لأبي بكر الرازي الجصاص",
    "type": "prose",
-   "bytes": 165850,
+   "bytes": 159466,
    "path": "prose/تج ِِِِ1.txt",
    "source_catalog": "https://archive.org/details/1_20200715_20200715_1106",
    "title_source": "catalog"
@@ -24341,7 +24341,7 @@
    "title": "سلسلة هذا ديننا عدد محرم 1446ـ فتاوي أبو أنس البخاري",
    "author": "",
    "type": "prose",
-   "bytes": 161513,
+   "bytes": 148658,
    "path": "prose/سلسلة هذا ديننا عدد محرم 1446ـ فتاوي أبو أنس البخاري.txt",
    "source_catalog": "https://archive.org/details/1446_20240812",
    "title_source": "catalog"
@@ -24422,7 +24422,7 @@
    "title": "الاستشرلق المستشرق القسيس إيليجا كولا أكنلادي ومنهجه في ترجمة معاني القرآن الكريم إلى لغة اليوربا كتاب",
    "author": "",
    "type": "prose",
-   "bytes": 158734,
+   "bytes": 148822,
    "path": "prose/الاستشرلق المستشرق القسيس إيليجا كولا أكنلادي ومنهجه في ترجمة معاني القرآن الكريم إلى لغة اليوربا كتاب.txt",
    "source_catalog": "https://archive.org/details/0389Pdf_20180403",
    "title_source": "catalog"
@@ -24962,7 +24962,7 @@
    "title": "كتاب الإحالة التكرارية ودورها في التماسك النصي بين القدامى والمحدثين ميلود نزار",
    "author": "",
    "type": "prose",
-   "bytes": 138202,
+   "bytes": 134748,
    "path": "prose/كتاب الإحالة التكرارية ودورها في التماسك النصي بين القدامى والمحدثين ميلود نزار.txt",
    "source_catalog": "https://archive.org/details/0790pdf_201912",
    "title_source": "catalog"
@@ -25403,7 +25403,7 @@
    "title": "الاستشرلق منهج الإسقاط في الدراسات القرآنية عند المستشرقين كتاب",
    "author": "",
    "type": "prose",
-   "bytes": 118745,
+   "bytes": 115963,
    "path": "prose/الاستشرلق منهج الإسقاط في الدراسات القرآنية عند المستشرقين كتاب.txt",
    "source_catalog": "https://archive.org/details/0475Pdf_20180403",
    "title_source": "catalog"
@@ -26195,7 +26195,7 @@
    "title": "أثر التأويل في ظهور الفرق كتاب",
    "author": "",
    "type": "prose",
-   "bytes": 97890,
+   "bytes": 95597,
    "path": "prose/أثر التأويل في ظهور الفرق كتاب.txt",
    "source_catalog": "https://archive.org/details/0055Pdf_201804",
    "title_source": "catalog"
@@ -26276,7 +26276,7 @@
    "title": "الاستشرلق أهداف الترجمات الاستشراقية لمعاني القرآن الكريم ودوافعها كتاب",
    "author": "",
    "type": "prose",
-   "bytes": 96009,
+   "bytes": 93722,
    "path": "prose/الاستشرلق أهداف الترجمات الاستشراقية لمعاني القرآن الكريم ودوافعها كتاب.txt",
    "source_catalog": "https://archive.org/details/0416Pdf_201804",
    "title_source": "catalog"
@@ -26528,7 +26528,7 @@
    "title": "الاستشرلق أَثَرُ الاسْتِشْرَاقِ فِي الْحَمْلَةِ عَلَى رَسُولِ اللهِ صَلَّى اللّهُ عَلَيْهِ وَسَلَّم كتاب",
    "author": "",
    "type": "prose",
-   "bytes": 89834,
+   "bytes": 87542,
    "path": "prose/الاستشرلق أَثَرُ الاسْتِشْرَاقِ فِي الْحَمْلَةِ عَلَى رَسُولِ اللهِ صَلَّى اللّهُ عَلَيْهِ وَسَلَّم كتاب.txt",
    "source_catalog": "https://archive.org/details/0317Pdf_201804",
    "title_source": "catalog"
@@ -26645,7 +26645,7 @@
    "title": "كتاب آراء العلماء في تحديد أوجه الإعجاز",
    "author": "",
    "type": "prose",
-   "bytes": 87469,
+   "bytes": 86136,
    "path": "prose/كتاب آراء العلماء في تحديد أوجه الإعجاز.txt",
    "source_catalog": "https://archive.org/details/0006Pdf",
    "title_source": "catalog"
@@ -26699,7 +26699,7 @@
    "title": "القرآن، مفاتيح للقراءة",
    "author": "",
    "type": "prose",
-   "bytes": 86182,
+   "bytes": 83511,
    "path": "prose/القرآن، مفاتيح للقراءة.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -27023,7 +27023,7 @@
    "title": "الإعجاز معجزة إنزال الحديد وبأسه الشديد Z كتاب",
    "author": "",
    "type": "prose",
-   "bytes": 79580,
+   "bytes": 74339,
    "path": "prose/الإعجاز معجزة إنزال الحديد وبأسه الشديد Z كتاب.txt",
    "source_catalog": "https://archive.org/details/0268ZPdf",
    "title_source": "catalog"
@@ -27248,7 +27248,7 @@
    "title": "الاستشرلق مناهج المستشرقين الألمان في ترجمات القرآن الكريم في ضوء نظريات الترجمة الحديثة كتاب",
    "author": "",
    "type": "prose",
-   "bytes": 74058,
+   "bytes": 65112,
    "path": "prose/الاستشرلق مناهج المستشرقين الألمان في ترجمات القرآن الكريم في ضوء نظريات الترجمة الحديثة كتاب.txt",
    "source_catalog": "https://archive.org/details/0470Pdf_20180403",
    "title_source": "catalog"
@@ -27392,7 +27392,7 @@
    "title": "سلسلة مجله اكثوس المسيحية الارثوذكسيه",
    "author": "القمص اثناسيوس فهمي جورج",
    "type": "prose",
-   "bytes": 70186,
+   "bytes": 67011,
    "path": "prose/سلسلة مجله اكثوس المسيحية الارثوذكسيه.txt",
    "source_catalog": "https://archive.org/details/047_20190909",
    "title_source": "catalog"
@@ -27608,7 +27608,7 @@
    "title": "كتاب اسم الفاعل بين الإعمال والإهما لفي القراءات القرآنيةاسم الفاعل بين الإعمال والإهما لفي القراءات القرآنية",
    "author": "",
    "type": "prose",
-   "bytes": 62278,
+   "bytes": 59715,
    "path": "prose/كتاب اسم الفاعل بين الإعمال والإهما لفي القراءات القرآنيةاسم الفاعل بين الإعمال والإهما لفي القراءات القرآنية.txt",
    "source_catalog": "https://archive.org/details/0547pdf_201912",
    "title_source": "catalog"
@@ -27959,7 +27959,7 @@
    "title": "الأنوار البهية في الرد على من زعم أن في القرآن أخطاء لغوية كتاب",
    "author": "",
    "type": "prose",
-   "bytes": 50977,
+   "bytes": 49195,
    "path": "prose/الأنوار البهية في الرد على من زعم أن في القرآن أخطاء لغوية كتاب.txt",
    "source_catalog": "https://archive.org/details/0624Pdf_201804",
    "title_source": "catalog"
@@ -28139,7 +28139,7 @@
    "title": "دراسة نقدية لتأويل معنى يَسْتَفِزَّهُم في الآية 103 من سورة الإسراء د. عبدالرحيم الشريف",
    "author": "",
    "type": "prose",
-   "bytes": 46871,
+   "bytes": 45766,
    "path": "prose/دراسة نقدية لتأويل معنى يَسْتَفِزَّهُم في الآية 103 من سورة الإسراء د. عبدالرحيم الشريف.txt",
    "source_catalog": "https://archive.org/details/103-103-.-.",
    "title_source": "catalog"
@@ -28823,7 +28823,7 @@
    "title": "الاستشرلق المستشرقون و آثار سوء فهم اللغة على مقاصد النص القرآني كتاب",
    "author": "",
    "type": "prose",
-   "bytes": 32001,
+   "bytes": 30399,
    "path": "prose/الاستشرلق المستشرقون و آثار سوء فهم اللغة على مقاصد النص القرآني كتاب.txt",
    "source_catalog": "https://archive.org/details/0396Pdf_20180403",
    "title_source": "catalog"
